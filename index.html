@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Very Easy Task Tracker</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1>📝 Task Tracker</h1>
+
+ <!-- ✅ placeholder will be changed in JS -->
+ <input id="taskInput" placeholder="Enter a task..." />
+
+ <button onclick="showTask()">Show Task</button>
+ <!-- ❌ old: clearTasks() → ✅ new: clearTask() -->
+ <button onclick="clearTask()">Clear</button>
+
+ <div id="output"></div>
+
+ <!-- BONUS buttons -->
+ <button onclick="makeBold()">Make Bold</button>
+ <button onclick="makeItalic()">Make Italic</button> <!-- ✅ New italic button -->
+ <button onclick="tryInnerHTML()">Try innerHTML</button>
+ <button onclick="tryTextContent()">Try textContent</button> <!-- ✅ textContent demo -->
+
+ <script src="app.js"></script>
+</body>
+</html>

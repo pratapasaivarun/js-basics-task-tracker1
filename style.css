@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 40px;
+}
+
+#output {
+  margin-top: 20px;
+  padding: 10px;
+  min-height: 40px;
+  border: 1px solid #ccc;
+}
